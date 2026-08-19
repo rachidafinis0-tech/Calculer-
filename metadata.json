@@ -1,0 +1,6 @@
+{
+  "name": "CalcPulse - Free Online Calculators Hub",
+  "description": "Comprehensive, modern calculator platform featuring finance, health, math, and conversion calculators with real-time results, charts, and formulas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
